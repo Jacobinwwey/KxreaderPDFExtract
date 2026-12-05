@@ -1,0 +1,2 @@
+# 本项目零第三方依赖，只用 Python 标准库（3.8+）。
+# 这里保留文件是为了让 `pip install -r requirements.txt` 这种习惯不至于报错。
